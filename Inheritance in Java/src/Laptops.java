@@ -1,6 +1,6 @@
 public class Laptops extends Electronics { //Single inheritance
     private String Brand;
-    String Manufacturer;
+    protected String Manufacturer;
 
     public Laptops(String name, String brand, String Manufacturer) {
         super(name);
@@ -38,9 +38,9 @@ public class Laptops extends Electronics { //Single inheritance
     public String toString() {
         return "Laptops{" +
                 "Name='" + getName() + '\'' +
-                ", Brand='" + Brand + '\'' +
-                ", Manufacturer='" + Manufacturer + '\'' +
-                ", Laptop Price='" + "$ " + Price + '\'' +
+                ", Brand='" + getBrand() + '\'' +
+                ", Manufacturer='" + getManufacturer() + '\'' +
+                ", Laptop Price='" + "$ " + getPrice() + '\'' +
                 '}';
     }
 

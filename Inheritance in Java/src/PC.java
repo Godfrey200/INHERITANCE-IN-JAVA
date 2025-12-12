@@ -59,11 +59,11 @@ public class PC extends Laptops{  //multilevel inheritance
         return "PC{" +
                 "Name='" + getName() + '\'' +
                 ", Brand='" + getBrand() + '\'' +
-                ", Storage Capacity='" + Storage + '\'' +
-                ", Manufacturer='" + Manufacturer + '\'' +
-                ", Laptop Generation='" + Generation + '\'' +
-                ", Year Manufactured='" + YearMade + '\'' +
-                ", Price='" + "$ " + Price + '\'' +
+                ", Storage Capacity='" + getStorage() + '\'' +
+                ", Manufacturer='" + getManufacturer() + '\'' +
+                ", Laptop Generation='" + getGeneration() + '\'' +
+                ", Year Manufactured='" + getYearMade() + '\'' +
+                ", Price='" + "$ " + getPrice() + '\'' +
                 '}';
     }
 
