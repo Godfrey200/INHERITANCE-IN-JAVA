@@ -4,13 +4,13 @@ public class TestElectronics {
         Electronics electronics2 = new Electronics("Electronic Product");
         electronics2.setPrice(455);
 
-        Laptops laptop = new Laptops(electronics2.Name, "MacBook", "Appl.Co");
+        Laptops laptop = new Laptops(electronics2.getName(), "MacBook", "Appl.Co");
         laptop.setPrice(840);
 
-        PC pc1 = new PC(laptop.Name, laptop.Brand, laptop.Manufacturer, "560GB", "12 Generation", 2025);
+        PC pc1 = new PC(laptop.getName(), laptop.getBrand(), laptop.Manufacturer, "560GB", "12 Generation", 2025);
         pc1.setPrice(2999);
 
-        Phones Phone = new Phones(electronics2.Name, electronics2.getPrice(), "iPhone", 2023);
+        Phones Phone = new Phones(electronics2.getName(), electronics2.getPrice(), "iPhone", 2023);
 
 //        electronics2.GetInfo();
 //        System.out.println(" ");
