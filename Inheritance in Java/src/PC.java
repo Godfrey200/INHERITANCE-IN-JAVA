@@ -1,7 +1,7 @@
 public class PC extends Laptops{  //multilevel inheritance
-    String Storage;
-    String Generation;
-    int YearMade;
+    private String Storage;
+    private String Generation;
+    private int YearMade;
 
     public PC(String name, String brand, String Manufacturer, String storage, String generation, int yearMade) {
         super(name, brand, Manufacturer);
