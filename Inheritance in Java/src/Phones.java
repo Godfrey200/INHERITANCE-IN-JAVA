@@ -42,7 +42,7 @@ public class Phones extends Electronics{
     @Override
     public String toString() {
         return "Phone {" +
-                "Name='" + Name + '\'' +
+                "Name='" + getName() + '\'' +
                 ", Brand='" + Brand + '\'' +
                 ", Price='" + "$ " + Price + '\'' +
                 ", Year Of Manufacture='" + YearMade + '\'' +
