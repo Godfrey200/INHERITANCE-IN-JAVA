@@ -1,5 +1,5 @@
 public class Electronics {
-    private String Name;
+    protected String Name;
     protected double Price;
     public Electronics(String name) {
         Name = name;
@@ -24,8 +24,8 @@ public class Electronics {
     @Override
     public String toString() {
         return "Electronics{" +
-                "Name='" + Name + '\'' +
-                "Price='" + "$ " + Price + '\'' +
+                "Name='" + getName() + '\'' +
+                "Price='" + "$ " + getPrice() + '\'' +
                 '}';
     }
 
