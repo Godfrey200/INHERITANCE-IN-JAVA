@@ -1,7 +1,7 @@
 public class Phones extends Electronics{
-    double Price;
-    String Brand;
-    int YearMade;
+    protected double Price;
+    private String Brand;
+    private int YearMade;
 
     public Phones(String name, double price, String brand, int yearMade) {
         super(name);
@@ -43,9 +43,9 @@ public class Phones extends Electronics{
     public String toString() {
         return "Phone {" +
                 "Name='" + getName() + '\'' +
-                ", Brand='" + Brand + '\'' +
-                ", Price='" + "$ " + Price + '\'' +
-                ", Year Of Manufacture='" + YearMade + '\'' +
+                ", Brand='" + getBrand() + '\'' +
+                ", Price='" + "$ " + getPrice() + '\'' +
+                ", Year Of Manufacture='" + getYearMade() + '\'' +
                 '}';
     }
     public void GetInfo() {
