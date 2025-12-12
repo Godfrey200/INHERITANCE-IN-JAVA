@@ -1,6 +1,6 @@
 public class Electronics {
-    String Name;
-    double Price;
+    private String Name;
+    protected double Price;
     public Electronics(String name) {
         Name = name;
     }
