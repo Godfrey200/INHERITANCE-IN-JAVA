@@ -57,8 +57,8 @@ public class PC extends Laptops{  //multilevel inheritance
     @Override
     public String toString() {
         return "PC{" +
-                "Name='" + Name + '\'' +
-                ", Brand='" + Brand + '\'' +
+                "Name='" + getName() + '\'' +
+                ", Brand='" + getBrand() + '\'' +
                 ", Storage Capacity='" + Storage + '\'' +
                 ", Manufacturer='" + Manufacturer + '\'' +
                 ", Laptop Generation='" + Generation + '\'' +

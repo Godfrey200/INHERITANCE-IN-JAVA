@@ -1,5 +1,5 @@
 public class Laptops extends Electronics { //Single inheritance
-    String Brand;
+    private String Brand;
     String Manufacturer;
 
     public Laptops(String name, String brand, String Manufacturer) {
@@ -37,7 +37,7 @@ public class Laptops extends Electronics { //Single inheritance
     @Override
     public String toString() {
         return "Laptops{" +
-                "Name='" + Name + '\'' +
+                "Name='" + getName() + '\'' +
                 ", Brand='" + Brand + '\'' +
                 ", Manufacturer='" + Manufacturer + '\'' +
                 ", Laptop Price='" + "$ " + Price + '\'' +
